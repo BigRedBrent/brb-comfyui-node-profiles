@@ -1,6 +1,6 @@
 [project]
 name = "brb-comfyui-node-profiles"
-version = "1.2.4"
+version = "1.2.5"
 description = "Save node settings, like prompts, images, models and seeds, as named presets, and switch between them with one click. Like snapshots of your workflow's settings, so one workflow can hold many prompt and image setups. Works well with Dynamic Prompts and Random Prompts to save different wildcard prompts and easily switch between them."
 license = { file = "LICENSE" }
 

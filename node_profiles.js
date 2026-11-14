@@ -1644,6 +1644,8 @@ app.registerExtension({
         }
 
         NodeProfilesNode.title = NODE_TITLE;
+        NodeProfilesNode.description =
+            "Save node settings, like prompts, images, models and seeds, as named presets, and switch between them with one click.";
         NodeProfilesNode.category = "utils";
         LiteGraph.registerNodeType(NODE_TYPE, NodeProfilesNode);
         console.log(`${LOG_PREFIX} Loaded`);
